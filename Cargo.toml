@@ -327,3 +327,10 @@ let_underscore_must_use = "allow"
 let_underscore_untyped = "allow"
 self_named_module_files = "allow" # Disabled waiting on https://github.com/rust-lang/rust-clippy/issues/9602
 significant_drop_tightening = "allow" # Too many false positives
+
+# TEMPORARY, drop before merging: build against the unreleased AccessKit and winit fixes.
+[patch.crates-io]
+accesskit = { git = "https://github.com/ntjohnson1/accesskit", branch = "native-activity-support" }
+accesskit_consumer = { git = "https://github.com/ntjohnson1/accesskit", branch = "native-activity-support" }
+accesskit_winit = { git = "https://github.com/ntjohnson1/accesskit", branch = "native-activity-support" }
+winit = { git = "https://github.com/ntjohnson1/winit", branch = "android-unhandled-hover-v0.30" }
